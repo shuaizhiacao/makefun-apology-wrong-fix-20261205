@@ -1,1 +1,1 @@
-Sorry — I patched the symptom, closed the ticket, then the root cause filed a bug about me.
+Sorry — I patched the symptom, closed the ticket, then the root cause filed a bug about me. Severity: me.
